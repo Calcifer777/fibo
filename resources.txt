@@ -1,0 +1,4 @@
+https://docs.trustgraph.ai/guides/ontology-rag/
+https://owlready2.readthedocs.io/
+https://spec.edmcouncil.org/fibo/page/owl
+https://rdflib.readthedocs.io
